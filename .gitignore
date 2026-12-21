@@ -1,0 +1,11 @@
+# Python 虚拟环境与缓存
+venv/
+__pycache__/
+*.pyc
+
+# 本地生成的向量数据库文件
+chromadb_db/
+
+# 敏感密钥文件与个人助手配置
+.env
+GEMINI.md

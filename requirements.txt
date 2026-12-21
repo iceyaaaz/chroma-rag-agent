@@ -1,0 +1,4 @@
+chromadb==1.5.9
+tokenizers<1.0
+sentence-transformers
+openai
