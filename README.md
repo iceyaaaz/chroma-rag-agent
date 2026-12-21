@@ -34,3 +34,5 @@ python rag_assistant.py
 - [ ] **v2.0**：支持 `PyMuPDF` 解析真实 PDF 与 `RecursiveCharacterTextSplitter` 按段落智能切分
 - [ ] **v3.0**：基于原生 `openai` SDK 手写 Tool Calling，将知识库检索封装为 Agent 工具实现自主决策
 - [ ] **v4.0**：结合 MySQL 业务库、FastAPI 流式接口与 LangGraph 状态编排
+
+> 🤝 本项目由 Icey 与 Antigravity (Gemini) 结对学习构建。
