@@ -9,3 +9,8 @@ chromadb_db/
 # 敏感密钥文件与个人助手配置
 .env
 GEMINI.md
+
+# "游乐场"，放随手做的实验和练习
+playground/
+
+*.db
