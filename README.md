@@ -10,16 +10,15 @@
 - **原生 Tool Calling 双工具 Agent（v3.0）**：不依赖重型框架，基于 `openai` SDK 手写多步推理循环（`max_steps` 防死循环），结合 **Chroma PDF 检索 + SQLite 只读 Text-to-SQL** 双工具智能路由与跨源协同，并通过 **Pydantic v2** 自动生成 Tool Schema、校验参数及实现三层纵深只读安全防御。
 
 ## 📁 项目结构
-- `demo1.py`：Chroma 内存模式与语义检索初体验
-- `demo2.py`：持久化存储、集合管理与 `where` 元数据过滤
-- `demo3_zh.py`：自定义中文 Embedding 模型与余弦距离检索
-- `handbook.txt`：模拟企业员工手册知识库文档
-- `rag_assistant.py`：v2.0 多文档 PDF 本地中文 RAG 问答助手（Chroma + DeepSeek）
-- `agent.py`：v3.0 原生 Tool Calling 双工具智能 Agent（Chroma PDF + SQLite + Pydantic）
+- `agent.py`：**v3.0** 原生 Tool Calling 双工具智能 Agent（Chroma PDF + SQLite + Pydantic，当前稳定版入口）
+- `rag_assistant.py`：**v2.0** 多文档 PDF 本地中文 RAG 问答助手（Chroma + DeepSeek）
 - `docs/`：企业示例 PDF 知识库目录（`员工手册_2026.pdf`、`IT运维指南.pdf`）
 - `reports/`：各版本功能验收报告与运行截图归档
-- `demo4_pdf.py`：`PyMuPDF` 逐页抽取真实 PDF 文本实验
-- `demo5_split.py`：PDF 假换行清洗与 `RecursiveCharacterTextSplitter` 智能切分实验
+- `requirements.txt`：项目依赖清单
+
+> 💡 **历史版本与配套实验仓**：
+> - 历史大版本快照可通过右侧 **Tags**（`v1.0` / `v2.0` / `v3.0`）一键切换查看。
+> - 底层原理拆解与分步实验代码（Chroma 检索、原生 Tool Calling、现代 LangChain 6 课、LangGraph 状态图等）已统一分类归档至配套实验仓 👉 [ai-agent-learning-labs](https://github.com/iceyaaaz/ai-agent-learning-labs)。
 
 ## 🚀 快速运行
 
